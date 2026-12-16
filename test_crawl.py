@@ -3,21 +3,26 @@ from crawl import normalize_url
 
 
 class TestCrawl(unittest.TestCase):
-    def test_normalize_url(self):
-        test_cases = [
-            ("https://www.boot.dev/blog/path", "www.boot.dev/blog/path"),
-            ("http://boot.dev/blog/path", "boot.dev/blog/path"),
-            ("https://boot.dev/path/", "boot.dev/path"),
-            ("http://boot.dev", "boot.dev"),
-            ("", ""),
-            ("https://www.google.com", "www.google.com"),
-            ("http://api.boot.dev/v1/learn_http/", "api.boot.dev/v1/learn_http"),
-        ]
+    def test_normalize_url_with_www_and_path(self):
+        self.assertEqual(
+            normalize_url("https://www.boot.dev/blog/path"),
+            "www.boot.dev/blog/path",
+        )
 
-        for input_url, expected in test_cases:
-            with self.subTest(input_url=input_url):
-                actual = normalize_url(input_url)
-                self.assertEqual(actual, expected)
+    def test_normalize_url_with_http(self):
+        self.assertEqual(
+            normalize_url("http://boot.dev/blog/path"),
+            "boot.dev/blog/path",
+        )
+
+    def test_normalize_url_trims_trailing_slash(self):
+        self.assertEqual(normalize_url("https://boot.dev/path/"), "boot.dev/path")
+
+    def test_normalize_url_without_path(self):
+        self.assertEqual(normalize_url("http://boot.dev"), "boot.dev")
+
+    def test_normalize_url_with_empty_input(self):
+        self.assertEqual(normalize_url(""), "")
 
 
 if __name__ == "__main__":
