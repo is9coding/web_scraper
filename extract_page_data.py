@@ -2,7 +2,7 @@ from get_heading_from_html import get_heading_from_html
 from get_first_paragraph_from_html import get_first_paragraph_from_html
 from get_urls_from_html import get_urls_from_html
 from get_images_from_html import get_images_from_html
-from typing import Any, TypedDict
+from typing import TypedDict
 
 
 class PageData(TypedDict):
