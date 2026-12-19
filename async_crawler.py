@@ -2,7 +2,7 @@ from urllib import parse
 import asyncio
 import aiohttp
 from crawl import normalize_url
-from extract_page_data import extract_page_data, PageData
+from extract_page_data import extract_page_data
 
 
 class AsyncCrawler:

@@ -1,0 +1,8 @@
+import json
+
+
+def write_json_report(page_data: dict[str, object], filename: str = "report.json"):
+    sorted_page_data = sorted(page_data.values(), key=lambda page: page["url"])
+    with open(filename, "w", encoding="utf-8") as f:
+        json.dump(sorted_page_data, f, indent=2)
+        print(f"Report written into file: {filename}")
