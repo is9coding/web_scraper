@@ -24,6 +24,12 @@ class TestCrawl(unittest.TestCase):
     def test_normalize_url_with_empty_input(self):
         self.assertEqual(normalize_url(""), "")
 
+    def test_normalize_url_ignores_fragment(self):
+        self.assertEqual(
+            normalize_url("https://boot.dev/path#section"),
+            "boot.dev/path",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

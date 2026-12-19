@@ -10,6 +10,4 @@ def normalize_url(url: str) -> str:
         result += split.path.rstrip("/")
     if split.query:
         result += "?" + split.query
-    if split.fragment:
-        result += "#" + split.fragment
     return result

@@ -1,7 +1,11 @@
 from async_crawler import AsyncCrawler
+from extract_page_data import PageData
 
 
-async def crawl_site_async(url: str, max_cocurrency: int, max_pages: int):
-    async with AsyncCrawler(url, max_cocurrency, max_pages) as crawler:
-        await crawler.crawl()
-        return crawler.__page_data__
+async def crawl_site_async(
+    url: str,
+    max_concurrency: int,
+    max_pages: int,
+) -> tuple[dict[str, PageData], set[str]]:
+    async with AsyncCrawler(url, max_concurrency, max_pages) as crawler:
+        return await crawler.crawl()
