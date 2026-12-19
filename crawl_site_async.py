@@ -1,5 +1,5 @@
 from async_crawler import AsyncCrawler
-from extract_page_data import PageData
+from functions.extract_page_data import PageData
 
 
 async def crawl_site_async(

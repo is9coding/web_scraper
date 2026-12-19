@@ -1,7 +1,7 @@
 import argparse
 import unittest
 
-from main import http_url, positive_int
+from functions.cli import http_url, positive_int
 
 
 class TestMainArguments(unittest.TestCase):

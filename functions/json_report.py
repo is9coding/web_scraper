@@ -1,5 +1,5 @@
 import json
-from extract_page_data import PageData
+from functions.extract_page_data import PageData
 
 
 def write_json_report(

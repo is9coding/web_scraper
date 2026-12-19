@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from json_report import write_json_report
+from functions.json_report import write_json_report
 
 
 class TestJsonReport(unittest.TestCase):

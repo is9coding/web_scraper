@@ -1,5 +1,5 @@
 import unittest
-from get_urls_from_html import get_urls_from_html
+from functions.get_urls_from_html import get_urls_from_html
 
 
 class TestGetURLs(unittest.TestCase):

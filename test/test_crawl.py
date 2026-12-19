@@ -1,5 +1,5 @@
 import unittest
-from crawl import normalize_url
+from functions.crawl import normalize_url
 
 
 class TestCrawl(unittest.TestCase):

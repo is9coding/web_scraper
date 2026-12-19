@@ -1,5 +1,5 @@
 import unittest
-from get_images_from_html import get_images_from_html
+from functions.get_images_from_html import get_images_from_html
 
 
 class TestGetImages(unittest.TestCase):

@@ -1,5 +1,5 @@
 import unittest
-from get_heading_from_html import get_heading_from_html
+from functions.get_heading_from_html import get_heading_from_html
 
 
 class TestGetHeading(unittest.TestCase):

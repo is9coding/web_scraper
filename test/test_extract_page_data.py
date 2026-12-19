@@ -1,5 +1,5 @@
 import unittest
-from extract_page_data import extract_page_data
+from functions.extract_page_data import extract_page_data
 
 
 class TestExtractPageData(unittest.TestCase):

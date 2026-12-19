@@ -1,5 +1,5 @@
 import unittest
-from get_first_paragraph_from_html import get_first_paragraph_from_html
+from functions.get_first_paragraph_from_html import get_first_paragraph_from_html
 
 
 class TestGetFirstParagraph(unittest.TestCase):

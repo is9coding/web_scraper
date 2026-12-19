@@ -4,8 +4,8 @@ import aiohttp
 from types import TracebackType
 from typing import Self
 from constants import REQUEST_TIMEOUT_SECONDS
-from crawl import normalize_url
-from extract_page_data import extract_page_data, PageData
+from functions.crawl import normalize_url
+from functions.extract_page_data import extract_page_data, PageData
 
 
 class AsyncCrawler:
